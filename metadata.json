@@ -1,0 +1,6 @@
+{
+  "name": "FastPickup - نظام سحب البيك أب ومتابعة المناديب",
+  "description": "منصة متكاملة لإدارة وسحب شحنات البيك أب من التجار، إسناد العناوين للمناديب على الهاتف، ومراقبة العمليات الحية لحظياً لشركات الشحن",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
