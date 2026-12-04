@@ -1,6 +1,6 @@
 import { createClient, SupabaseClient } from '@supabase/supabase-js';
 
-const supabaseUrl = 'https://supabase.co';
+const supabaseUrl = 'https://' + 'qxqlmsyxrtyktnwhpivg.supabase.co';
 const supabaseAnonKey = 'sb_publishable_8HFNdWcceULNbJ8VNrhe1w_qdWenP6o';
 export const isSupabaseConfigured = Boolean(supabaseUrl && supabaseAnonKey);
 
